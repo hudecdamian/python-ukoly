@@ -15,7 +15,7 @@ while mistnost <= pocet_mistnosti:
     print(f"Zadej rozměry {mistnost}. místnosti:")
     strana_a = float(input("Zadejte délku (v metrech): "))
     strana_b = float(input("Zadejte šířku (v metrech): "))
-    obsah_mistnosti += vypocet_obsahu(strana_a, strana_b)
+    obsah_mistnosti = vypocet_obsahu(strana_a, strana_b)
     if obsah_mistnosti != None:
         obsah += obsah_mistnosti
         mistnost += 1
